@@ -6,40 +6,39 @@ const Secondsection = () => {
 
     return (
 
-        <Flex py={20} flexDirection='column' 
-        gap={20}>
+        <Flex py={20} flexDirection='column'
+            gap={20}>
             <Box>
                 <Heading textAlign={'center'} fontSize={'40px'} textDecoration={'underline'}>
                     Smart Code Practice
                 </Heading>
             </Box>
 
-
             <Flex
                 alignItems={'center'} justifyContent='center'
                 gap={20}
-                flexDirection={{base:'column' , ms: 'column' , md: 'column' , lg:'row' }}
+                flexDirection={{ base: 'column', ms: 'column', md: 'column', lg: 'row' }}
             >
                 <Box>
                     <Image src={girlImg} alt='' />
                 </Box>
-                <Flex 
-                width={'500px'}
-                flexDirection='column'
-                gap={4}
+                <Flex
+                    width={'500px'}
+                    flexDirection='column'
+                    gap={4}
                 >
 
-                    <Text 
-                     fontSize={'18px'} color={'#800000'}
-                     margin={0}>TRY SOMETHING NEW FOR YOU</Text>
-                    <Heading 
-                    fontSize={'2xl'}
-                    letterSpacing={'4px'}>Create Own website</Heading>
+                    <Text
+                        fontSize={'18px'} color={'#800000'}
+                        margin={0}>TRY SOMETHING NEW FOR YOU</Text>
+                    <Heading
+                        fontSize={'2xl'}
+                        letterSpacing={'4px'}>Create Own website</Heading>
                     <Text fontSize={'18px'}>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur in itaque, fugiat quisquam eius odio eos aliquam suscipit voluptate! Nobis quaerat sequi alias, omnis blanditiis vel dolore aliquid facilis velit.</Text>
 
-                    <Button 
-                    bg='#fea576' color='#000'
-                    width='150px'
+                    <Button
+                        bg='#fea576' color='#000'
+                        width='150px'
                     >Check Our</Button>
 
                 </Flex>
